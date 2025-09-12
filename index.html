@@ -1,0 +1,113 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anantha Lakshmi ECE Department</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            /* Replace this URL with your favorite college photo for background */
+            background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJu4qsIFarxvH2_13I22p1kU0ndz_fFrXeBw&s') no-repeat center center fixed;
+            background-size: cover;
+            color: #333;
+        }
+        header { background: #b71c1c; color: #fff; padding: 1rem 2rem; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 5px rgba(0,0,0,0.08); }
+        .logo { height: 70px; margin-right: 1rem; background: #fff; border-radius: 10px; padding: 0.3rem; }
+        nav ul { display: flex; gap: 1.7rem; list-style: none; }
+        nav a { color: #fff; text-decoration: none; font-weight: bold; font-size: 1rem; transition: color 0.2s; }
+        nav a:hover { color: #ffb400; }
+        main { max-width: 1000px; margin: 2rem auto; padding: 1rem; }
+        .hero { background: #c62828; color: #fff; padding: 2rem 1rem; border-radius: 8px; text-align: center; margin-bottom: 2rem; }
+        h1 { font-size: 2.5rem; margin-bottom: 0.5rem; font-weight: bold; }
+        p { font-size: 1.2rem; margin-bottom: 1rem; }
+        section {
+            margin-bottom: 2rem;
+            background: rgba(255,255,255,0.87); /* semi-transparent for better readability */
+            padding: 1.3rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+        }
+        h2 { color: #b71c1c; margin-bottom: 1rem; border-bottom: 2px solid #ffb400; padding-bottom: 0.2rem; display: inline-block; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap: 1rem; }
+        .gallery img { width: 100%; height: 180px; object-fit: cover; border-radius: 7px; box-shadow: 0 2px 6px rgba(0,0,0,0.13);}
+        .gallery img:hover { transform: scale(1.04); transition: 0.3s;}
+        form { display: flex; flex-direction: column; gap: 1rem; max-width: 480px; }
+        label { font-weight: bold; color: #b71c1c; }
+        input, textarea { padding: 0.6rem; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; resize: vertical; }
+        button { background: #ffb400; color: #b71c1c; border: none; padding: 0.7rem; border-radius: 4px; font-size: 1.1rem; font-weight: bold; cursor: pointer; }
+        button:hover { background: #c28b00; }
+        footer { text-align: center; padding: 1rem; color: #666; background: #f4f7f9; border-top: 1px solid #e5e5e5; }
+        @media(max-width: 600px){
+            nav ul { flex-direction: column; gap: 1rem; }
+            .gallery { grid-template-columns: 1fr; }
+            .logo { height: 50px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <!-- Replace src URL below with your actual college logo URL if you want a different logo -->
+        <img src="https://allegiance-educare.in/storage/uploads/colleges/thumb/250_250_1699513037logonew21.png" alt="Anantha Lakshmi Institute Logo" class="logo" />
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Welcome to ECE Department</h1>
+            <p>Explore technology and innovation at Anantha Lakshmi Institute of Technology & Sciences.<br>
+               Join our Electronics & Communication Engineering community for excellence in education and research.</p>
+        </section>
+
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <!-- Replace these src URLs with any other direct links to your college images -->
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJu4qsIFarxvH2_13I22p1kU0ndz_fFrXeBw&s" alt="College Campus" />
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShvAwP9Yn2F7oT16usFzUM2CPZNqcsqSC1Zw&s" alt="Labs" />
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZlnL4u3tgZYjH0t7htQOBUK9RRF7wrmdoBQ&s" alt="Seminar Hall" />
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlYiUAJokbgp_CzruYKAySYg982ZoNAZH2CJJU_e9GfyRiAGBGNLLtL_fd1rSMAb_v2aM&usqp=CAU" alt="Library" />
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <form action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your email address" required />
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <p style="margin-top:1rem;font-weight:bold;">
+                Department Office: ece.department@alts.edu<br>
+                Phone: +91 9533513999, 9676023906, 9492288869<br>
+                Near S.K.U., Itikalapalli (V), Ananthapuramu
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Anantha Lakshmi Institute of Technology & Sciences | ECE Department. All rights reserved.
+    </footer>
+</body>
+</html>
+
+
+
+
