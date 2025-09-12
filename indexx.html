@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anantha Lakshmi Institute of Technology & Sciences</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', 'Tahoma', 'Geneva', 'Verdana', sans-serif;
+      background: #faf9f9;
+      color: #222;
+    }
+    .header {
+      background: #a31215;
+      color: #fff;
+      padding: 26px 0 16px 0;
+      text-align: center;
+      border-bottom: 3px solid #950c12;
+      position: relative;
+    }
+    .header .logo-bg {
+      background: #fff;
+      border-radius: 16px;
+      width: 72px;
+      height: 56px;
+      box-shadow: 0 1px 8px rgba(0,0,0,0.10);
+      margin: 0 auto 13px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .header .logo-bg img {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: none;
+      display: block;
+    }
+    .header .title {
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: .5px;
+    }
+    .header .subtitle {
+      font-size: 1.05rem;
+      opacity: 0.95;
+      margin-top: -6px;
+      font-weight: 500;
+    }
+    .navbar {
+      display: flex;
+      justify-content: center;
+      background: #8c1013;
+      padding: 0;
+      margin: 0;
+      border-bottom: 2px solid #73090b;
+    }
+    .navbar a {
+      color: #fff;
+      padding: 14px 32px;
+      display: block;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1.09rem;
+      letter-spacing: .3px;
+      transition: background 0.3s;
+      border-right: 1px solid #a71317;
+    }
+    .navbar a:last-child {
+      border-right: none;
+    }
+    .navbar a:hover {
+      background: #b91b20;
+    }
+    .container {
+      max-width: 700px;
+      margin: 36px auto 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 24px rgba(40,0,0,0.07);
+      padding: 32px 32px 24px 32px;
+      border: 1px solid #eee;
+    }
+    h2 {
+      text-align: center;
+      color: #600e1d;
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 28px;
+      letter-spacing: .5px;
+    }
+    .section-title {
+      color: #a31215;
+      font-weight: 600;
+      font-size: 1.12rem;
+      margin: 22px 0 7px 0;
+      letter-spacing: .2px;
+    }
+    ul {
+      margin-top: 0;
+      margin-bottom: 16px;
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 7px;
+      line-height: 1.47;
+    }
+    .main-section {
+      display: none;
+      margin-top: 30px;
+    }
+    .main-section.active {
+      display: block;
+    }
+    .gallery-img {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 12px;
+      display: block;
+      margin: 20px auto;
+    }
+    @media (max-width: 760px) {
+      .container {
+        margin: 24px 8px 0 8px;
+        padding: 20px 5% 18px 5%;
+      }
+      .header, .navbar {
+        padding-left: 0;
+        padding-right: 0;
+      }
+      .navbar a {
+        padding: 12px 10px;
+        font-size: 1rem;
+      }
+      .gallery-img {
+        max-width: 98%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo-bg">
+      <img src="https://tampacareercounsellors.allegiance-educare.in/storage/uploads/colleges/thumb/250_250_1699513037logonew21.png" alt="College Logo">
+    </div>
+    <div class="title">Anantha Lakshmi Institute of Technology & Sciences</div>
+    <div class="subtitle">Department of Electronics and Communication Engineering</div>
+  </div>
+  <div class="navbar">
+    <a href="#" id="aboutTab">About</a>
+    <a href="#" id="galleryTab">Gallery</a>
+    <a href="#" id="eprayogshalaTab">EPrayogshala</a>
+    <a href="#" id="contactTab">Contact</a>
+  </div>
+  <div class="container">
+    <div id="aboutSection" class="main-section active">
+      <h2>About the Institute and Department</h2>
+      <div class="section-title">INSTITUTE VISION:</div>
+      <div>
+        To produce globally competent professionals who can contribute to industry, Research & Society at large with environment and ethical consciousness.
+      </div>
+      <div class="section-title">INSTITUTE MISSION:</div>
+      <ul>
+        <li>M1: Adopt continuous improvements in innovative teaching learning methods and state-of-the-art infrastructure to transform students into industry ready professionals.</li>
+        <li>M2: Bridge the gap between curriculum and industry requirements through preparation for industry readiness and students employability enhancement programs.</li>
+        <li>M3: Integrate ethical, societal, and environmental awareness into the students through curricular and co-curricular activities.</li>
+      </ul>
+      <div class="section-title">DEPARTMENT VISION:</div>
+      <div>
+        To produce professional engineers in Electronics and Communication with ethical consciousness to meet local and global standards.
+      </div>
+      <div class="section-title">DEPARTMENT MISSION:</div>
+      <ul>
+        <li>M1: Providing an ambience of teaching-learning process through the state-of-art infrastructure and modern tools for imparting latest technical skills among the students.</li>
+        <li>M2: Providing student-centric facilities and training for the students to acquire a strong collaboration with Electronics Industry.</li>
+        <li>M3: Providing value-based education to find solutions for societal needs.</li>
+      </ul>
+      <div class="section-title">PEO’S (PROGRAM EDUCATIONAL OBJECTIVES)</div>
+      <ul>
+        <li>PEO 1: Graduates can acquire competent knowledge in Electronics and Communication Engineering.</li>
+        <li>PEO 2: Graduates can have successful entrepreneurial and professional careers in the core and allied areas of electronics and communication engineering.</li>
+        <li>PEO 3: Graduates can possess communication skills and work efficiently on team-based projects in electronics, and communication with a sense of social responsibility.</li>
+      </ul>
+    </div>
+
+    <div id="gallerySection" class="main-section">
+      <h2>Gallery</h2>
+      <!-- Image placeholder: Nothing shows until you provide a real image address -->
+      <img src="https://images.shiksha.com/mediadata/images/1744022951phplkIe8v_205x160.jpg" alt="gallary" class="image">
+<img src="https://image-static.collegedunia.com/public/reviewPhotos/356725/IMG-20230305-WA0005.jpg" alt="gallary" class="image">
+      <!-- Example for later: <img src="" alt="Gallery Image" class="gallery-img"> -->
+    </div>
+
+    
+<div id="eprayogshalaSection" class="main-section">
+  <h2>EPrayogshala</h2>
+  <div style="display:flex; gap:20px;">
+    <div style="width:40%; border-right:1px solid #ccc; padding-right:10px;">
+      <h3>Technical Domains</h3>
+      <ul id="domainList" style="list-style:none; padding-left:0; cursor:pointer; color:#a31215;"></ul>
+    </div>
+    <div style="width:60%; padding-left:10px;">
+      <h3>Projects</h3>
+      <ul id="projectList" style="list-style:none; padding-left:0; cursor:pointer; color:#600e1d;"></ul>
+      <div id="projectDetails" style="margin-top:20px; border-top:1px solid #ccc; padding-top:10px; color:#222; font-size:0.95rem;"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Embedded project data - truncated example, replace with actual processed data
+  const projectData = {
+    "Power and Energy Systems": [
+      {
+        "title": "Wireless Charging for Automobiles",
+        "batch": "ECE-01",
+        "guide": "Dr. Y. L. Ajay Kumar",
+        "students": ["KANUL MOHAMMED REHAN PARWEZ", "AKULA SADIA FIRDOUS", "ANDRA SNIGDHA SRI", "MALA MADHUSUDHAN", "YAKKALURI AVINASH REDDY"],
+        "section": "A",
+        "objective": "To design a wireless energy transmission system to charge electric vehicle batteries without physical connectors.",
+        "scope": "Study inductive coupling principles, design transmitter and receiver coils, develop a prototype charging pad, and evaluate efficiency and safety across distances."
+      },
+      {
+        "title": "Battery Management System",
+        "batch": "ECE-05",
+        "guide": "Mrs. G. Aruna Kumari",
+        "students": ["MANGALI SHILPA", "NAMA YASHASWINI", "VISWANATHAM SOMASHEKAR", "PULACHARLA CHENNAKESAVA REDDY", "PULAKUNTA SANDEEP KUMAR"],
+        "section": "A",
+        "objective": "To create a system that monitors and optimizes battery health and performance.",
+        "scope": "Monitor voltage, current, and temperature; implement protection algorithms; design balancing circuits; and simulate performance under different loads."
+      }
+      // Add other projects similarly...
+    ],
+    "Embedded & Arduino Based Projects": [
+      {
+        "title": "Smart Irrigation System",
+        "batch": "ECE-04",
+        "guide": "Mrs. B. Almas",
+        "students": ["MALLEPOGULA SUMATHI", "BOYA THARUN KUMAR", "DUDDUKUNTA LOKESWAR REDDY", "KURUBA JAYANTHI", "KONETI BHARATH"],
+        "section": "A",
+        "objective": "To develop an intelligent irrigation system that waters crops based on soil moisture levels.",
+        "scope": "Use soil moisture sensors, develop automated control using Arduino or ESP32, connect system to mobile alerts or apps, and optimize for water conservation."
+      }
+      // Add other projects similarly...
+    ]
+    // Add more domains and their projects...
+  };
+
+  // UI Elements
+  const domainList = document.getElementById('domainList');
+  const projectList = document.getElementById('projectList');
+  const projectDetails = document.getElementById('projectDetails');
+
+  // Populate domain list
+  Object.keys(projectData).forEach(domain => {
+    const li = document.createElement('li');
+    li.textContent = domain;
+    li.style.padding = '6px 0';
+    li.onclick = () => {
+      // Highlight selected domain
+      [...domainList.children].forEach(child => child.style.fontWeight = 'normal');
+      li.style.fontWeight = 'bold';
+      // Clear previous project details
+      projectDetails.innerHTML = '';
+      // Populate project titles
+      projectList.innerHTML = '';
+      projectData[domain].forEach(project => {
+        const projLi = document.createElement('li');
+        projLi.textContent = project.title;
+        projLi.style.padding = '4px 0';
+        projLi.onclick = () => {
+          // Highlight selected project
+          [...projectList.children].forEach(child => child.style.fontWeight = 'normal');
+          projLi.style.fontWeight = 'bold';
+          // Show project details
+          projectDetails.innerHTML = `
+            <h4>${project.title}</h4>
+            <p><strong>Batch:</strong> ${project.batch}</p>
+            <p><strong>Guide:</strong> ${project.guide}</p>
+            <p><strong>Section:</strong> ${project.section}</p>
+            <p><strong>Students:</strong> ${project.students.join(', ')}</p>
+            <p><strong>Objective:</strong> ${project.objective}</p>
+            <p><strong>Scope:</strong> ${project.scope}</p>
+          `;
+        };
+        projectList.appendChild(projLi);
+      });
+    };
+    domainList.appendChild(li);
+  });
+</script>
+    </div>
+
+    <div id="contactSection" class="main-section">
+      <h2>Contact</h2>
+      <p>
+        Department of Electronics and Communication Engineering<br>
+        Anantha Lakshmi Institute of Technology & Sciences<br>
+        Email: <a href="mailto:info@alitst.edu.in">info@alitst.edu.in</a><br>
+        Phone: +91-12345-67890
+      </p>
+    </div>
+  </div>
+  <script>
+    // Navigation logic for tab switching
+    const tabs = [
+      {tab: "aboutTab", section: "aboutSection"},
+      {tab: "galleryTab", section: "gallerySection"},
+      {tab: "eprayogshalaTab", section: "eprayogshalaSection"},
+      {tab: "contactTab", section: "contactSection"}
+    ];
+
+    tabs.forEach(({tab, section}) => {
+      document.getElementById(tab).addEventListener("click", function(e){
+        e.preventDefault();
+        tabs.forEach(({section: sec}) => {
+          document.getElementById(sec).classList.remove("active");
+        });
+        document.getElementById(section).classList.add("active");
+      });
+    });
+
+    // Start with About section active
+    document.getElementById("aboutSection").classList.add("active");
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
